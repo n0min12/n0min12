@@ -82,9 +82,3 @@ Bachelor's Degree — Information Systems
 Exchange Student — Spring 2026
 
 ---
-
-## Let's Connect
-
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: YOUR_LINKEDIN_LINK
-- Email: YOUR_EMAIL
